@@ -18,7 +18,7 @@
   "properties": {
     "version": "1",
     "created": "2025-10-29T00:00:00Z",
-    "updated": "2026-03-31T17:12:26.995707Z",
+    "updated": "2026-08-10T12:58:07.082377Z",
     "type": "workflow",
     "title": "ML4Floods inference for flood extent estimation using pre-trained model on Sentinel-2 or Landsat-9 data",
     "description": "ML4Floods is an end-to-end ML pipeline for flood extent estimation using optical satellite data from Sentinel-2 or Landsat-8/9 acquisition",
@@ -125,7 +125,7 @@
     ],
     "license": "CC-BY-4.0",
     "osc:type": "workflow",
-    "osc:project": "geohazards-tep",
+    "osc:project": "GEP",
     "osc:status": "completed"
   },
   "links": [
@@ -134,15 +134,15 @@
       "hreflang": "en",
       "title": "User Manual",
       "created": "2025-10-29T00:00:00Z",
-      "updated": "2026-03-31T17:12:26.995688Z",
+      "updated": "2026-08-10T12:58:07.082343Z",
       "href": "https://eoap.github.io/app-ml4floods/"
     },
     {
       "rel": "related",
       "type": "application/json",
       "hreflang": "en-US",
-      "title": "Project: Geohazards",
-      "href": "../../projects/geohazards-tep/collection.json"
+      "title": "Project: GEP",
+      "href": "../../projects/GEP/collection.json"
     },
     {
       "rel": "root",
@@ -165,7 +165,7 @@
       "title": "ML4Floods inference for flood extent estimation using pre-trained model on Sentinel-2 or Landsat-9 data",
       "created": "2025-10-29T00:00:00Z",
       "updated": "2025-10-29T00:00:00Z",
-      "href": "oci://ghcr.io/eoap/app-ml4floods/app-ml4floods:latest"
+      "href": "https://processing.geohazards-tep.eu/7465727261647565/processes/ml4floods-v0-4-2/package"
     },
     {
       "rel": "application-platform",
@@ -180,6 +180,13 @@
       "hreflang": "en-US",
       "title": "OGC API Processes - Process: ml4floods-v0-4-2",
       "href": "https://processing.geohazards-tep.eu/7465727261647565/processes/ml4floods-v0-4-2"
+    },
+    {
+      "rel": "alternate",
+      "type": "text/html",
+      "hreflang": "en-US",
+      "title": "GEP Geobrowser - Process: ml4floods-v0-4-2",
+      "href": "https://geobrowser.terradue.com/processes/ml4floods-v0-4-2"
     }
   ]
 }
