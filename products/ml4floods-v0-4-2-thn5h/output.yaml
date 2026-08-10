@@ -1,0 +1,206 @@
+flood-delineation:
+  mediaType: application/json
+  schema: https://schemas.opengis.net/ogcapi/features/part1/1.0/openapi/schemas/featureCollectionGeoJSON.yaml
+  value:
+    features:
+    - assets:
+        flood-delineation:
+          alternate:
+            https:
+              alternate:name: HTTPS
+              href: http://download.geohazards-tep.eu/collections/ml4floods-v0-4-2-thn5h-hebqq4/items/S2B_MSIL2A_20241031T105109_R051_T31SBD_20241031T133016-flood-delineation/assets/flood-delineation
+          auth:refs:
+          - signed_url_auth
+          file:size: 2829153
+          href: s3://argo-wf-gep-7465727261647565/ml4floods-v0-4-2-thn5h-hebqq4/ml4floods-v0-4-2-thn5h-hebqq4/S2B_MSIL2A_20241031T105109_R051_T31SBD_20241031T133016-flood-delineation/flood-delineation.tif
+          roles:
+          - data
+          - visual
+          type: image/tiff; application=geotiff; profile=cloud-optimized
+      bbox:
+      - -0.49897689949407076
+      - 38.70992019514051
+      - 0.8113480734536898
+      - 39.72904326385254
+      collection: ml4floods-v0-4-2-thn5h-hebqq4
+      geometry:
+        coordinates:
+        - - - -0.45026011043706254
+            - 38.70992019514051
+          - - 0.8113480734536898
+            - 38.74036995655777
+          - - 0.7803992080953408
+            - 39.72904326385254
+          - - -0.49897689949407076
+            - 39.69750946757935
+          - - -0.45026011043706254
+            - 38.70992019514051
+        type: Polygon
+      id: S2B_MSIL2A_20241031T105109_R051_T31SBD_20241031T133016-flood-delineation
+      links:
+      - href: https://processing.geohazards-tep.eu/7465727261647565/7465727261647565/jobs/ml4floods-v0-4-2-thn5h
+        rel: processing-execution
+        title: 'OGC API Processes job id: ml4floods-v0-4-2-thn5h'
+        type: application/json
+      - href: https://view.geohazards-tep.eu/7465727261647565/collections/ml4floods-v0-4-2-thn5h-hebqq4/items/S2B_MSIL2A_20241031T105109_R051_T31SBD_20241031T133016-flood-delineation/tiles/WebMercatorQuad/{z}/{x}/{y}@1x?&assets=flood-delineation&nodata=0&colormap=%7B%220%22%3A%20%5B0%2C%200%2C%200%2C%20255%5D%2C%20%221%22%3A%20%5B0%2C%20128%2C%200%2C%20255%5D%2C%20%222%22%3A%20%5B0%2C%200%2C%20255%2C%20255%5D%2C%20%223%22%3A%20%5B255%2C%20255%2C%20255%2C%20255%5D%2C%20%225%22%3A%20%5B255%2C%200%2C%200%2C%20255%5D%7D
+        rel: xyz
+        render: default
+        title: Flood delineation visualized through a XYZ
+        type: image/png
+      - alternate:
+          internal:
+            href: http://gep-stac-catalog-7465727261647565-stac-fastapi-dbaas-istio-eso/collections/ml4floods-v0-4-2-thn5h-hebqq4/items/S2B_MSIL2A_20241031T105109_R051_T31SBD_20241031T133016-flood-delineation
+          s3:
+            href: s3://argo-wf-gep-7465727261647565/ml4floods-v0-4-2-thn5h-hebqq4/ml4floods-v0-4-2-thn5h-hebqq4/S2B_MSIL2A_20241031T105109_R051_T31SBD_20241031T133016-flood-delineation/S2B_MSIL2A_20241031T105109_R051_T31SBD_20241031T133016-flood-delineation.json
+        href: https://results.geohazards-tep.eu/7465727261647565/collections/ml4floods-v0-4-2-thn5h-hebqq4/items/S2B_MSIL2A_20241031T105109_R051_T31SBD_20241031T133016-flood-delineation
+        rel: self
+        type: application/json
+      - alternate:
+          internal:
+            href: http://gep-stac-catalog-7465727261647565-stac-fastapi-dbaas-istio-eso/collections/ml4floods-v0-4-2-thn5h-hebqq4
+          s3:
+            href: s3://argo-wf-gep-7465727261647565/ml4floods-v0-4-2-thn5h-hebqq4/ml4floods-v0-4-2-thn5h-hebqq4/collection.json
+        href: https://results.geohazards-tep.eu/7465727261647565/collections/ml4floods-v0-4-2-thn5h-hebqq4
+        rel: collection
+        title: ml4floods v0-4-2 processing results (ml4floods-v0-4-2-thn5h)
+        type: application/json
+      - alternate:
+          internal:
+            href: http://gep-stac-catalog-7465727261647565-stac-fastapi-dbaas-istio-eso/collections/ml4floods-v0-4-2-thn5h-hebqq4
+          s3:
+            href: s3://argo-wf-gep-7465727261647565/ml4floods-v0-4-2-thn5h-hebqq4/ml4floods-v0-4-2-thn5h-hebqq4/collection.json
+        href: s3://argo-wf-gep-7465727261647565/ml4floods-v0-4-2-thn5h-hebqq4/ml4floods-v0-4-2-thn5h-hebqq4/collection.json
+        rel: parent
+        title: ml4floods v0-4-2 processing results (ml4floods-v0-4-2-thn5h)
+        type: application/json
+      - alternate:
+          internal:
+            href: http://gep-stac-catalog-7465727261647565-stac-fastapi-dbaas-istio-eso/
+          s3:
+            href: s3://argo-wf-gep-7465727261647565/ml4floods-v0-4-2-thn5h-hebqq4/catalog.json
+        href: s3://argo-wf-gep-7465727261647565/ml4floods-v0-4-2-thn5h-hebqq4/catalog.json
+        rel: root
+        title: Flood delineation result
+        type: application/json
+      properties:
+        auth:schemes:
+          signed_url_auth:
+            description: Provides an authenticated download link for an asset URL
+              in the Location HTTP header
+            flows:
+              authorizationCode:
+                authorizationApi: http://download.geohazards-tep.eu/"7465727261647565"/collection/{collection_id}/items/{item_id}/assets/{asset_id}
+                method: GET
+                parameters:
+                  Authorization:
+                    description: Authentication credentials
+                    in: header
+                    required: 'true'
+                    schema:
+                      examples: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VySWQiOiJhYmNkMTIzIiwiZXhwaXJ5IjoxNjQ2NjM1NjExMzAxfQ.3Thp81rDFrKXr3WrY1MyMnNK8kKoZBX9lg-JwFznR-M
+                      type: string
+                  asset_id:
+                    in: path
+                    required: 'true'
+                    schema:
+                      examples: red
+                      type: string
+                  collection_id:
+                    in: path
+                    required: 'true'
+                    schema:
+                      examples: sentinel-2
+                      type: string
+                  config_key:
+                    in: path
+                    required: 'true'
+                    schema:
+                      examples: datalake
+                      type: string
+                  item_id:
+                    in: path
+                    required: 'true'
+                    schema:
+                      examples: S2B_MSIL2A_20240910T094029_N0511_R036_T33TWF_20240910T130556
+                      type: string
+            type: signedUrl
+        datetime: '2026-06-25T13:26:43.985020Z'
+        processing:datetime: '2026-06-25T13:27:03Z'
+        processing:facility: gep
+        processing:version: 0.4.2
+        proj:bbox:
+        - 199980
+        - 4290240
+        - 309780
+        - 4400040
+        proj:code: EPSG:32631
+        proj:geometry:
+          coordinates:
+          - - - 199980
+              - 4290240
+            - - 309780
+              - 4290240
+            - - 309780
+              - 4400040
+            - - 199980
+              - 4400040
+            - - 199980
+              - 4290240
+          type: Polygon
+        proj:shape:
+        - 10980
+        - 10980
+        proj:transform:
+        - 10
+        - 0
+        - 199980
+        - 0
+        - -10
+        - 4400040
+        - 0
+        - 0
+        - 1
+        renders:
+          default:
+            assets:
+            - flood-delineation
+            colormap:
+              '0':
+              - 0
+              - 0
+              - 0
+              - 255
+              '1':
+              - 0
+              - 128
+              - 0
+              - 255
+              '2':
+              - 0
+              - 0
+              - 255
+              - 255
+              '3':
+              - 255
+              - 255
+              - 255
+              - 255
+              '5':
+              - 255
+              - 0
+              - 0
+              - 255
+            nodata: '0'
+            title: Flood delineation
+      stac_extensions:
+      - https://stac-extensions.github.io/projection/v2.0.0/schema.json
+      - https://stac-extensions.github.io/raster/v1.1.0/schema.json
+      - https://stac-extensions.github.io/render/v2.0.0/schema.json
+      - https://stac-extensions.github.io/file/v2.1.0/schema.json
+      - https://stac-extensions.github.io/processing/v1.2.0/schema.json
+      - https://stac-extensions.github.io/authentication/v1.0.0/schema.json
+      - https://stac-extensions.github.io/alternate-assets/v1.2.0/schema.json
+      - https://stac-extensions.github.io/web-map-links/v1.2.0/schema.json
+      stac_version: 1.1.0
+      type: Feature
+    type: FeatureCollection
