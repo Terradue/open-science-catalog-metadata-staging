@@ -1,0 +1,164 @@
+{
+  "id": "opt-calibration-v1-0-0",
+  "type": "Feature",
+  "geometry": {
+    "type": "MultiPoint",
+    "coordinates": [
+      [
+        -180.0,
+        -90.0,
+        180.0,
+        90.0
+      ]
+    ]
+  },
+  "conformsTo": [
+    "http://www.opengis.net/spec/ogcapi-records-1/1.0/req/record-core"
+  ],
+  "properties": {
+    "version": "1",
+    "created": "2026-06-12T19:06:56Z",
+    "updated": "2026-08-10T13:11:18.524702Z",
+    "type": "workflow",
+    "title": "Optical Products Calibration",
+    "description": "This service provides calibrated images from optical EO data products. Optical calibrated products in output can be used as input for further thematic processing (e.g. co-location, co-registration).",
+    "keywords": [
+      "CWL",
+      "CWL Workflow",
+      "Workflow",
+      "Earth Observation",
+      "Earth Observation application package"
+    ],
+    "themes": [
+      {
+        "concepts": [
+          {
+            "id": "EARTH SCIENCE",
+            "title": "EARTH SCIENCE",
+            "description": "EARTH SCIENCE",
+            "url": "https://cmr.earthdata.nasa.gov/kms/concept/4ad0c52d-6449-48ff-8678-adc6b2cebcb7"
+          },
+          {
+            "id": "ATMOSPHERE",
+            "title": "ATMOSPHERE",
+            "description": "EARTH SCIENCE > ATMOSPHERE",
+            "url": "https://cmr.earthdata.nasa.gov/kms/concept/4ad0c52d-6449-48ff-8678-adc6b2cebcb7"
+          },
+          {
+            "id": "ATMOSPHERIC RADIATION",
+            "title": "ATMOSPHERIC RADIATION",
+            "description": "EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC RADIATION",
+            "url": "https://cmr.earthdata.nasa.gov/kms/concept/4ad0c52d-6449-48ff-8678-adc6b2cebcb7"
+          }
+        ],
+        "scheme": "https://gcmd.earthdata.nasa.gov/kms/concepts/concept_scheme/sciencekeywords"
+      }
+    ],
+    "language": {
+      "code": "en-US",
+      "name": "English (United States)",
+      "alternate": "English (United States)",
+      "dir": "ltr"
+    },
+    "languages": [
+      {
+        "code": "en-US",
+        "name": "English (United States)",
+        "alternate": "English (United States)",
+        "dir": "ltr"
+      }
+    ],
+    "resourceLanguages": [
+      {
+        "code": "en-US",
+        "name": "English (United States)",
+        "alternate": "English (United States)",
+        "dir": "ltr"
+      }
+    ],
+    "formats": [
+      {
+        "name": "CWL",
+        "mediaType": "application/cwl"
+      }
+    ],
+    "contacts": [
+      {
+        "identifier": "https://orcid.org/0009-0000-1342-9736",
+        "name": "Brito, Fabrice",
+        "position": "Project Manager",
+        "organization": "Terradue",
+        "emails": [
+          {
+            "value": "fabrice.brito@terradue.com"
+          }
+        ]
+      }
+    ],
+    "license": "Apache-2.0",
+    "osc:type": "workflow",
+    "osc:project": "GEP",
+    "osc:status": "completed"
+  },
+  "links": [
+    {
+      "rel": "via",
+      "hreflang": "en",
+      "title": "User Manual",
+      "created": "2026-06-12T19:06:56Z",
+      "updated": "2026-08-10T13:11:18.524664Z",
+      "href": "https://docs.copernicuslac.terradue.com/services/intro/"
+    },
+    {
+      "rel": "related",
+      "type": "application/json",
+      "hreflang": "en-US",
+      "title": "Project: GEP",
+      "href": "../../projects/GEP/collection.json"
+    },
+    {
+      "rel": "root",
+      "type": "application/json",
+      "hreflang": "en-US",
+      "title": "Open Science Catalog",
+      "href": "../../catalog.json"
+    },
+    {
+      "rel": "parent",
+      "type": "application/json",
+      "hreflang": "en-US",
+      "title": "Workflows",
+      "href": "../catalog.json"
+    },
+    {
+      "rel": "application",
+      "type": "application/cwl",
+      "hreflang": "en-US",
+      "title": "Optical Products Calibration",
+      "created": "2026-06-12T19:06:56Z",
+      "updated": "2026-06-12T19:06:56Z",
+      "href": "https://processing.geohazards-tep.eu/7465727261647565/processes/opt-calibration-v1-0-0/package"
+    },
+    {
+      "rel": "application-platform",
+      "type": "text/html",
+      "hreflang": "en-US",
+      "title": "cwltool",
+      "href": "https://cwltool.readthedocs.io/en/latest/"
+    },
+    {
+      "rel": "via",
+      "type": "application/json",
+      "hreflang": "en-US",
+      "title": "OGC API Processes - Process: opt-calibration-v1-0-0",
+      "href": "https://processing.geohazards-tep.eu/7465727261647565/processes/opt-calibration-v1-0-0"
+    },
+    {
+      "rel": "alternate",
+      "type": "text/html",
+      "hreflang": "en-US",
+      "title": "GEP Geobrowser - Process: opt-calibration-v1-0-0",
+      "href": "https://geobrowser.terradue.com/processes/opt-calibration-v1-0-0"
+    }
+  ]
+}

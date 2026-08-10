@@ -1,0 +1,110 @@
+{
+  "type": "Collection",
+  "id": "opt-calibration-v1-0-0-bg2p6",
+  "stac_version": "1.1.0",
+  "description": "This service provides calibrated images from optical EO data products. Optical calibrated products in output can be used as input for further thematic processing (e.g. co-location, co-registration).",
+  "links": [
+    {
+      "rel": "via",
+      "href": "https://docs.copernicuslac.terradue.com/services/intro/",
+      "title": "User Manual"
+    },
+    {
+      "rel": "related",
+      "href": "../../projects/GEP/collection.json",
+      "type": "application/json",
+      "title": "Project: GEP"
+    },
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Open Science Catalog"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Products"
+    },
+    {
+      "rel": "related",
+      "href": "../../experiments/opt-calibration-v1-0-0-bg2p6/record.json",
+      "type": "application/json",
+      "title": "Experiment: Optical Products Calibration"
+    },
+    {
+      "rel": "related",
+      "href": "../../themes/land/catalog.json",
+      "type": "application/json",
+      "title": "Theme: Land"
+    },
+    {
+      "rel": "via",
+      "href": "https://processing.geohazards-tep.eu/7465727261647565/jobs/opt-calibration-v1-0-0-bg2p6/results",
+      "type": "application/json",
+      "title": "OGC API Processes - Job Results: opt-calibration-v1-0-0-bg2p6"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://geobrowser.terradue.com/jobs/opt-calibration-v1-0-0-bg2p6/results",
+      "type": "text/html",
+      "title": "GEP Geobrowser - Job Results: opt-calibration-v1-0-0-bg2p6"
+    },
+    {
+      "rel": "output",
+      "href": "./output.yaml",
+      "type": "application/yaml",
+      "title": "Output parameter"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/osc/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/themes/v1.0.0/schema.json"
+  ],
+  "osc:project": "GEP",
+  "osc:experiment": "opt-calibration-v1-0-0-bg2p6",
+  "osc:type": "product",
+  "osc:status": "completed",
+  "themes": [
+    {
+      "scheme": "https://github.com/stac-extensions/osc#theme",
+      "concepts": [
+        {
+          "id": "land"
+        }
+      ]
+    }
+  ],
+  "created": "2026-08-10T13:11:39Z",
+  "updated": "2026-08-10T13:11:39Z",
+  "title": "Optical Products Calibration",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180.0,
+          -90.0,
+          180.0,
+          90.0
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-08-10T12:57:06Z",
+          "2026-08-10T13:09:42Z"
+        ]
+      ]
+    }
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "CWL",
+    "CWL Workflow",
+    "Workflow",
+    "Earth Observation",
+    "Earth Observation application package"
+  ]
+}

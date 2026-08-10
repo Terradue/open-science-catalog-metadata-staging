@@ -1,0 +1,10 @@
+bap: 'false'
+civ: 'true'
+landsat_scl: 'false'
+ndbi: 'true'
+ndvi: 'true'
+ndwi: 'true'
+reference: https://stac.dataspace.copernicus.eu/v1/collections/sentinel-2-l2a/items/S2A_MSIL2A_20260331T094051_N0512_R036_T33TYM_20260331T164410
+sentinel2_cloudless: 'false'
+sir: 'true'
+trc: 'true'
